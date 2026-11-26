@@ -27,3 +27,23 @@ Permutations with 2 particles: definition, S/A operators, action on operators
 Permutation with N particles: transpositions, parity, complete Symmetrizer S, complete Antisimmetrizer A
 
 Eigenstates of S / A, and orthogonal subspaces
+
+# 24/11
+
+S + A /= I in general, physical states , symmetrisation postulate: fermions & bosons
+
+remark & consequences, Slater determinants
+
+occupation number representation, example 2 fermions on a L=4 site lattice
+
+derivation of Bose / Fermi distributions
+
+
+# 26/11
+
+classical limit of Bose/Fermi 
+
+second quantization
+
+creation/destruction operators for bosons
+
