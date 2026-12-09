@@ -47,3 +47,28 @@ second quantization
 
 creation/destruction operators for bosons
 
+# 01/12
+
+creation/ destruction operator for fermions. commutators algebra, 
+
+an exercise:  an hopping hamiltonian 2 fermions 3 sites with an on-site perturbation
+
+# 03/12
+
+field operators, hamiltonian in second quantisation: heuristic route
+
+# 08/12 Holiday
+
+# 10/12 
+
+hamiltonian in second quantisation: heuristic route (part 2)
+
+
+# 15/12
+
+quantum computing intro: qubits, gates
+
+
+# 16/12
+
+quantum computing examples: readout problem, SWAP test
