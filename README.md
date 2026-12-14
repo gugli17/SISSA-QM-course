@@ -63,8 +63,12 @@ field operators, hamiltonian in second quantisation: heuristic route
 
 hamiltonian in second quantisation: heuristic route (part 2)
 
+density matrices
+
 
 # 15/12
+
+reduced density matrix
 
 quantum computing intro: qubits, gates
 
